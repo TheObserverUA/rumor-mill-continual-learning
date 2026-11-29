@@ -131,7 +131,7 @@ To run the standalone Python proof-of-concept demonstrating thalamic gating, bot
 
 ## 8. License
 
-Apache2.0
+Apache-2.0. Author: TheObserverUA
 
 ---
 *Feedback, critiques, and experimental implementations are welcome via Issues or Pull Requests.*
